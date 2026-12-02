@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Today's Top Promotion - $500 Sam's Club Gift Card</title>
+  
+  <!-- Google Fonts: Inter & Playfair Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          },
+          colors: {
+            sams: {
+              bg: '#09111e',
+              card: '#0f1b2e',
+              cardInner: '#13223a',
+              royal: '#0060a9',
+              deep: '#004b8d',
+              cyan: '#38bdf8',
+              sky: '#00a9e0',
+            }
+          },
+          animation: {
+            'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'shimmer': 'shimmer 2.8s infinite linear',
+          },
+          keyframes: {
+            shimmer: {
+              '0%': { transform: 'translateX(-100%)' },
+              '100%': { transform: 'translateX(100%)' }
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-[#09111e] text-white font-sans antialiased min-h-screen flex flex-col items-center justify-between selection:bg-[#00a9e0] selection:text-white relative overflow-x-hidden">
+
+  <!-- Ambient Royal Blue Radial Glow Background -->
+  <div class="fixed inset-0 pointer-events-none z-0" style="background: radial-gradient(circle at 50% 0%, rgba(0, 96, 169, 0.28) 0%, rgba(0, 75, 141, 0.12) 40%, rgba(9, 17, 30, 1) 80%);"></div>
+  <div class="fixed top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[380px] h-[380px] rounded-full bg-[#0060a9]/15 blur-[100px] pointer-events-none z-0"></div>
+
+  <!-- Main Mobile-First Container (max-width: 440px) -->
+  <main class="w-full max-w-[440px] mx-auto px-4 pt-6 pb-8 relative z-10 flex flex-col gap-5">
+
+    <!-- Header & Status Bar -->
+    <header class="flex flex-col items-center text-center gap-3">
+      <!-- Top Title -->
+      <div class="space-y-0.5">
+        <p class="text-[11px] uppercase tracking-[0.22em] text-[#38bdf8] font-semibold">
+          Today's top
+        </p>
+        <h1 class="font-serif text-3xl sm:text-[32px] font-bold tracking-tight text-white leading-none">
+          PROMOTION
+        </h1>
+      </div>
+
+      <!-- Status Pill Bar -->
+      <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-[#0f1b2e]/90 border border-[#38bdf8]/25 shadow-sm backdrop-blur-md text-xs">
+        <span class="inline-flex items-center gap-1.5 font-medium text-slate-200">
+          <span class="relative flex h-2 w-2">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#38bdf8] opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2 w-2 bg-[#00a9e0]"></span>
+          </span>
+          1 offer live
+        </span>
+        <span class="text-slate-600">•</span>
+        <span class="text-slate-400 font-normal">Updated today</span>
+      </div>
+    </header>
+
+    <!-- Primary Featured Offer Card -->
+    <section class="rounded-[18px] bg-gradient-to-b from-[#12223b] to-[#0c1627] border border-[#38bdf8]/30 shadow-[0_18px_45px_-12px_rgba(0,96,169,0.45)] overflow-hidden relative">
+      
+      <!-- Top Subtle Accent Line -->
+      <div class="h-[2px] w-full bg-gradient-to-r from-transparent via-[#38bdf8] to-transparent opacity-80"></div>
+
+      <!-- Custom Crisp SVG/HTML Sam's Club Promo Banner -->
+      <div class="p-3.5 pb-0">
+        <div class="relative w-full aspect-[16/9] rounded-[14px] overflow-hidden bg-gradient-to-br from-[#0060a9] via-[#004b8d] to-[#081c38] border border-white/15 shadow-inner flex items-center justify-between p-4 sm:p-5 select-none">
+          
+          <!-- Decorative Geometric Grid & Light Flare -->
+          <svg class="absolute inset-0 w-full h-full opacity-20 pointer-events-none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <pattern id="samsGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+                <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#38bdf8" stroke-width="0.6"/>
+              </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#samsGrid)" />
+          </svg>
+          <div class="absolute -right-8 -top-8 w-40 h-40 rounded-full bg-[#38bdf8]/25 blur-2xl pointer-events-none"></div>
+          <div class="absolute -left-8 -bottom-10 w-36 h-36 rounded-full bg-[#00a9e0]/20 blur-2xl pointer-events-none"></div>
+
+          <!-- Left Column: Sam's Club Branding & Member Exclusive Tag -->
+          <div class="relative z-10 flex flex-col justify-between h-full max-w-[54%]">
+            <div class="inline-flex items-center gap-1.5 bg-white/12 backdrop-blur-sm border border-white/20 px-2.5 py-1 rounded-full w-fit">
+              <span class="w-1.5 h-1.5 rounded-full bg-[#38bdf8]"></span>
+              <span class="text-[10px] font-bold uppercase tracking-wider text-white">Member Exclusive</span>
+            </div>
+
+            <div class="my-auto py-1">
+              <!-- Sam's Club Iconic Interlocking Diamond SVG + Wordmark -->
+              <div class="flex items-center gap-2 mb-1.5">
+                <svg class="w-7 h-7 shrink-0 drop-shadow" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <!-- Outer & Inner Interlocking Diamonds -->
+                  <path d="M24 4L40 20L24 36L8 20L24 4Z" stroke="#38bdf8" stroke-width="3.5" fill="#004b8d" fill-opacity="0.6"/>
+                  <path d="M24 12L40 28L24 44L8 28L24 12Z" stroke="#FFFFFF" stroke-width="3.5" fill="none"/>
+                </svg>
+                <span class="font-extrabold tracking-tight text-lg sm:text-xl text-white leading-none">
+                  sam’s club<span class="text-[#38bdf8] font-black">&lt;&gt;</span>
+                </span>
+              </div>
+              <p class="text-[11px] sm:text-xs text-sky-100/90 font-medium leading-snug">
+                Official Shopping &amp; Club Savings Reward
+              </p>
+            </div>
+
+            <div class="flex items-baseline gap-1.5">
+              <span class="text-xl sm:text-2xl font-extrabold text-white tracking-tight">$500</span>
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-[#38bdf8]">Value</span>
+            </div>
+          </div>
+
+          <!-- Right Column: Sleek 3D-Styled $500 Gift Card Visual -->
+          <div class="relative z-10 w-[44%] flex items-center justify-end">
+            <div class="w-full aspect-[1.58/1] rounded-xl bg-gradient-to-tr from-[#061326] via-[#0d2b52] to-[#0077c8] border border-sky-300/40 shadow-[0_10px_25px_rgba(0,0,0,0.45)] p-2.5 sm:p-3 flex flex-col justify-between transform rotate-[-3deg] hover:rotate-0 transition-transform duration-300 relative overflow-hidden">
+              <!-- Card Gloss Reflection -->
+              <div class="absolute inset-0 bg-gradient-to-tr from-transparent via-white/10 to-white/25 pointer-events-none"></div>
+              
+              <!-- Card Top Row -->
+              <div class="flex items-center justify-between relative z-10">
+                <svg class="w-4 h-4" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M24 4L40 20L24 36L8 20L24 4Z" stroke="#38bdf8" stroke-width="4"/>
+                  <path d="M24 12L40 28L24 44L8 28L24 12Z" stroke="#FFFFFF" stroke-width="4"/>
+                </svg>
+                <span class="text-[8px] font-bold uppercase tracking-widest text-sky-200/90 bg-white/10 px-1.5 py-0.5 rounded">
+                  GIFT CARD
+                </span>
+              </div>
+
+              <!-- Card Center Value -->
+              <div class="relative z-10 my-auto">
+                <div class="text-lg sm:text-xl font-extrabold text-white tracking-tight leading-none drop-shadow">
+                  $500
+                </div>
+                <div class="text-[8px] text-sky-200 font-medium tracking-wide mt-0.5">
+                  sam’s club
+                </div>
+              </div>
+
+              <!-- Card Bottom Strip -->
+              <div class="flex items-center justify-between border-t border-white/15 pt-1 relative z-10">
+                <span class="text-[7px] uppercase tracking-wider text-slate-300">In-Club &amp; Online</span>
+                <span class="w-3 h-2 rounded-[2px] bg-gradient-to-r from-sky-200 to-white opacity-80"></span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Card Body Content -->
+      <div class="p-5 pt-4 text-center flex flex-col items-center">
+        <!-- Main Card Title -->
+        <h2 class="text-[22px] sm:text-2xl font-extrabold text-white tracking-tight leading-snug">
+          $500 Sam's Club Gift Card
+        </h2>
+
+        <!-- Subtitle -->
+        <p class="text-sm text-slate-300 mt-1.5 font-normal leading-relaxed">
+          Limited-time Sam's Club shopping &amp; membership reward
+        </p>
+
+        <!-- Primary CTA Button -->
+        <a 
+          href="https://linkthem.net/aff_c?offer_id=4258&aff_id=181569" 
+          target="_blank" 
+          rel="noopener noreferrer"
+          class="group relative w-full mt-5 inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-[14px] font-bold text-base tracking-wide text-white bg-gradient-to-r from-[#0060a9] via-[#0077cc] to-[#00a9e0] hover:from-[#006ec2] hover:to-[#38bdf8] shadow-[0_8px_25px_-4px_rgba(0,169,224,0.55)] hover:shadow-[0_12px_30px_-4px_rgba(56,189,248,0.7)] active:scale-[0.985] transition-all duration-200 overflow-hidden"
+        >
+          <!-- Animated Sheen Overlay -->
+          <span class="absolute inset-0 w-full h-full bg-gradient-to-r from-transparent via-white/25 to-transparent -translate-x-full group-hover:animate-shimmer pointer-events-none"></span>
+          <span class="relative z-10">CLAIM NOW &rarr;</span>
+        </a>
+
+        <!-- Terms Line -->
+        <p class="text-[11.5px] text-slate-400 mt-3.5 font-medium flex items-center justify-center gap-1.5">
+          <svg class="w-3.5 h-3.5 text-[#38bdf8] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+          </svg>
+          <span>Valid for in-club and online purchases • Limited availability</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- "How It Works" 3-Step Section -->
+    <section class="rounded-[18px] bg-[#0f1b2e]/90 border border-slate-800/90 p-5 shadow-lg backdrop-blur-sm">
+      <div class="flex items-center justify-between mb-4">
+        <h3 class="text-xs font-bold uppercase tracking-[0.16em] text-[#38bdf8]">
+          How it works
+        </h3>
+        <span class="text-[11px] text-slate-400">3 quick steps</span>
+      </div>
+
+      <div class="flex flex-col gap-3">
+        <!-- Step 1 -->
+        <div class="flex items-center gap-3.5 p-3 rounded-[14px] bg-[#13223a]/80 border border-white/5 hover:border-[#38bdf8]/25 transition-colors">
+          <div class="relative shrink-0">
+            <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-[#0060a9]/40 to-[#00a9e0]/20 border border-[#38bdf8]/30 flex items-center justify-center text-[#38bdf8]">
+              <!-- Tap / Click Icon -->
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122"></path>
+              </svg>
+            </div>
+            <span class="absolute -top-1.5 -left-1.5 w-5 h-5 rounded-full bg-[#00a9e0] text-[#09111e] text-[10px] font-extrabold flex items-center justify-center shadow">
+              1
+            </span>
+          </div>
+          <div class="text-left">
+            <h4 class="text-sm font-bold text-white leading-tight">Click "Claim Now"</h4>
+            <p class="text-xs text-slate-400 mt-0.5 leading-snug">Tap the button above to access the official Sam's Club reward portal.</p>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="flex items-center gap-3.5 p-3 rounded-[14px] bg-[#13223a]/80 border border-white/5 hover:border-[#38bdf8]/25 transition-colors">
+          <div class="relative shrink-0">
+            <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-[#0060a9]/40 to-[#00a9e0]/20 border border-[#38bdf8]/30 flex items-center justify-center text-[#38bdf8]">
+              <!-- Checklist / Verify Icon -->
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path>
+              </svg>
+            </div>
+            <span class="absolute -top-1.5 -left-1.5 w-5 h-5 rounded-full bg-[#00a9e0] text-[#09111e] text-[10px] font-extrabold flex items-center justify-center shadow">
+              2
+            </span>
+          </div>
+          <div class="text-left">
+            <h4 class="text-sm font-bold text-white leading-tight">Complete Quick Steps</h4>
+            <p class="text-xs text-slate-400 mt-0.5 leading-snug">Enter your basic details and complete the required sponsor offers.</p>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="flex items-center gap-3.5 p-3 rounded-[14px] bg-[#13223a]/80 border border-white/5 hover:border-[#38bdf8]/25 transition-colors">
+          <div class="relative shrink-0">
+            <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-[#0060a9]/40 to-[#00a9e0]/20 border border-[#38bdf8]/30 flex items-center justify-center text-[#38bdf8]">
+              <!-- Gift Card / Reward Icon -->
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7"></path>
+              </svg>
+            </div>
+            <span class="absolute -top-1.5 -left-1.5 w-5 h-5 rounded-full bg-[#00a9e0] text-[#09111e] text-[10px] font-extrabold flex items-center justify-center shadow">
+              3
+            </span>
+          </div>
+          <div class="text-left">
+            <h4 class="text-sm font-bold text-white leading-tight">Receive Your $500 Reward</h4>
+            <p class="text-xs text-slate-400 mt-0.5 leading-snug">Redeem your Sam's Club gift card in-club or online at SamsClub.com.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="pt-2 pb-4 text-center flex flex-col items-center gap-3">
+      <div class="flex flex-wrap items-center justify-center gap-4 text-xs text-slate-400">
+        <button type="button" onclick="openModal('privacy')" class="hover:text-[#38bdf8] transition-colors cursor-pointer">
+          Privacy Policy
+        </button>
+        <span class="text-slate-700">•</span>
+        <button type="button" onclick="openModal('terms')" class="hover:text-[#38bdf8] transition-colors cursor-pointer">
+          Terms
+        </button>
+        <span class="text-slate-700">•</span>
+        <button type="button" onclick="openModal('disclaimer')" class="hover:text-[#38bdf8] transition-colors cursor-pointer">
+          Disclaimer
+        </button>
+      </div>
+      <p class="text-[11px] text-slate-500 max-w-[380px] leading-relaxed">
+        Independent promotional reward program. Sam's Club® is a registered trademark of Sam's West, Inc. This promotion is not sponsored, endorsed, or administered by Sam's Club.
+      </p>
+    </footer>
+
+  </main>
+
+  <!-- Clean Modal Popup for Footer Links -->
+  <div id="infoModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm transition-opacity" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="w-full max-w-[400px] rounded-[18px] bg-[#0f1b2e] border border-[#38bdf8]/30 shadow-2xl p-5 text-left relative animate-[fadeIn_0.15s_ease-out]">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-800">
+        <h3 id="modalTitle" class="text-base font-bold text-white">Policy Information</h3>
+        <button type="button" onclick="closeModal()" class="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition-colors cursor-pointer" aria-label="Close modal">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <div id="modalBody" class="py-4 text-xs sm:text-[13px] text-slate-300 leading-relaxed space-y-2.5 max-h-[60vh] overflow-y-auto">
+        <!-- Populated dynamically via JS -->
+      </div>
+      <div class="pt-2 flex justify-end">
+        <button type="button" onclick="closeModal()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-[#0060a9] hover:bg-[#0077cc] text-white transition-colors cursor-pointer">
+          Got it
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Modal Script -->
+  <script>
+    const modalContent = {
+      privacy: {
+        title: "Privacy Policy",
+        body: `
+          <p>We respect your privacy and are committed to protecting any personal information you share while participating in this promotional reward offer.</p>
+          <p>Information submitted on partner reward portals is used solely to verify eligibility, track offer completion, and deliver your selected gift card reward. We do not sell your personal contact details to unauthorized third parties.</p>
+        `
+      },
+      terms: {
+        title: "Terms & Conditions",
+        body: `
+          <p><strong>Eligibility:</strong> Open to legal residents aged 18 years or older. Limit one (1) promotional reward claim per household.</p>
+          <p><strong>Program Requirements:</strong> To qualify for the $500 Sam's Club Gift Card reward, participants must follow the link to the official reward portal and complete the designated sponsor deals or verification steps within the specified timeframe.</p>
+        `
+      },
+      disclaimer: {
+        title: "Promotional Disclaimer",
+        body: `
+          <p>This website operates as an independent promotional marketing page connecting users with third-party reward programs.</p>
+          <p>Sam's Club® and the Sam's Club diamond logo are trademarks of their respective owners. Trade names and trademarks are used strictly for identification of the gift card reward and do not imply affiliation or endorsement.</p>
+        `
+      }
+    };
+
+    const modalEl = document.getElementById('infoModal');
+    const modalTitleEl = document.getElementById('modalTitle');
+    const modalBodyEl = document.getElementById('modalBody');
+
+    function openModal(type) {
+      try {
+        const content = modalContent[type];
+        if (!content) return;
+        modalTitleEl.textContent = content.title;
+        modalBodyEl.innerHTML = content.body;
+        modalEl.classList.remove('hidden');
+        modalEl.classList.add('flex');
+      } catch (err) {
+        console.error('Error opening modal:', err);
+      }
+    }
+
+    function closeModal() {
+      try {
+        modalEl.classList.add('hidden');
+        modalEl.classList.remove('flex');
+      } catch (err) {
+        console.error('Error closing modal:', err);
+      }
+    }
+
+    // Close modal when clicking outside the card
+    modalEl.addEventListener('click', function(e) {
+      if (e.target === modalEl) {
+        closeModal();
+      }
+    });
+
+    // Close modal on Escape key press
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape' && !modalEl.classList.contains('hidden')) {
+        closeModal();
+      }
+    });
+  </script>
+</body>
+</html>
